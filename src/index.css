@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive: #3A4F41;
+  --color-olive-dark: #28382D;
+  --color-olive-soft: #4F6857;
+  --color-cream: #F9F6F0;
+  --color-ivory: #FBF9F5;
+  --color-brass: #C5A880;
+  --color-brass-dark: #A6865B;
+  --color-ink: #1F2421;
+  --color-muted: #666B67;
+  --color-stone: #E8E1D3;
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom thin artisanal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9F6F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3A4F41;
+}
+
+/* Hide horizontal scrollbar on carousel track while keeping drag/scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle linen grain overlay */
+.bg-linen-grain {
+  background-image: radial-gradient(rgba(58, 79, 65, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}

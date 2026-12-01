@@ -8,6 +8,8 @@
     "dev:full": "node scripts/dev-full.mjs",
     "start": "node scripts/dev-full.mjs",
     "build": "vite build",
+    "build:render": "npm install && npm run build && npm --prefix server install",
+    "start:prod": "node server/src/server.js",
     "lint": "eslint .",
     "preview": "vite preview",
     "server": "npm --prefix server start",

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: maison-valencon-textiles
+    runtime: node
+    plan: free
+    buildCommand: npm run build:render
+    startCommand: npm run start:prod
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        value: "*"
